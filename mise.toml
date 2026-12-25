@@ -10,7 +10,7 @@ postinstall = [
 
 [tools]
 betterleaks = "latest"
-jactionlint = "latest"
+arbitre = "latest"
 "pipx:bump-my-version" = "latest"
 "pipx:commit-check" = "latest"
 "pipx:copier" = "latest"
